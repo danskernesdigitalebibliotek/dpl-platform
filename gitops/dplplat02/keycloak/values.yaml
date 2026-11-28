@@ -234,7 +234,7 @@ keycloak:
     ## @param database.password Database password (only used when not using embedded database)
     password: ""
     ## @param database.existingSecret Name of existing secret for database credentials (only used when not using embedded database)
-    existingSecret: keycloak-pguser
+    existingSecret: keycloak-cloudnative-pg-app
     ## @param database.secretKeys Secret keys for database credentials (only used when not using embedded database)
     secretKeys:
       passwordKey: password
