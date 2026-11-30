@@ -8,7 +8,32 @@ use of terraform.
 The setup keeps a single terraform-state pr. environment. Each state is kept as
 separate blobs in a Azure Storage Account.
 
-![Overview of the Terraform setup](../../docs/diagrams/render-png/terraform_overview.png)
+```mermaid
+flowchart LR
+  ci([Continuous Integration])
+  ops([Operator])
+  tf[Terraform]
+
+  subgraph sub[Subscription]
+    subgraph rgterra[Resource Group: Terraform]
+      subgraph sa[Storage account]
+        tfstate[(Terraform state)]
+      end
+      subgraph kv[Key Vault]
+        storagekey[(Storage Account Key)]
+      end
+    end
+    subgraph rgmain[Resource Group: Main]
+      resources[Resources...]
+    end
+  end
+
+  ops -->|Uses| tf
+  ci -->|Uses| tf
+  tf <-->|1: Unlocks storage account key| storagekey
+  tf <-->|2: Reads state| tfstate
+  tf -->|3: Provisions resources and reconciles state| rgmain
+```
 
 Access to the storage account is granted via a Storage Account Key which is
 kept in a Azure Key Vault in the same resource-group. The key vault, storage account
