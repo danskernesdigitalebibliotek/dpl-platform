@@ -172,12 +172,12 @@ keycloak:
     ## @descriptionEnd
     certManager:
       ## @param tls.certManager.enabled Enable cert-manager integration for automatic certificate provisioning
-      enabled: true
+      enabled: false
       ## @param tls.certManager.issuerRef.name Name of the cert-manager Issuer or ClusterIssuer
       ## @param tls.certManager.issuerRef.kind Kind of the cert-manager issuer (Issuer or ClusterIssuer)
       ## @param tls.certManager.issuerRef.group Group of the cert-manager issuer (default: cert-manager.io)
       issuerRef:
-        name: "zerossl"
+        name: ""
         kind: ClusterIssuer
         group: cert-manager.io
       ## @param tls.certManager.duration Certificate duration (default: 2160h - 90 days)
