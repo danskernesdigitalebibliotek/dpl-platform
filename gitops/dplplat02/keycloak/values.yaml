@@ -294,7 +294,7 @@ keycloak:
     className: nginx
     ## @param ingress.annotations Additional annotations for the Ingress resource
     annotations:
-      cert-manager.io/cluster-issuer: letsencrypt
+      cert-manager.io/cluster-issuer: zerossl
       # kubernetes.io/ingress.class: nginx
       # kubernetes.io/tls-acme: "true"
       # nginx.ingress.kubernetes.io/backend-protocol: "HTTP"
