@@ -32,3 +32,7 @@ tasks:
         docker run \
           -v "${PWD}/diagrams:/data" rlespinasse/drawio-export:{{.DRAWIO_EXPORT_VERSION}} --remove-page-suffix --format svg --output render-svg --scale 2
 
+  check:sidebars:
+    desc: Check that every doc is linked from its _sidebar.md, and that all sidebar links resolve.
+    cmds:
+      - ../.github/scripts/docs-check-sidebars.sh .
