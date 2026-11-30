@@ -67,11 +67,6 @@ apps:
     namespace: minio
     automated: false
 
-  - name: minio-test
-    project: minio-test
-    namespace: minio-test
-    automated: false
-
   - name: minio-2
     project: minio-2
     namespace: minio-2
