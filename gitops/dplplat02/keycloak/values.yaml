@@ -310,7 +310,7 @@ keycloak:
     tls:
       - secretName: keycloak-tls
         hosts:
-          - keycloak.dpl.reload.dk
+          - keycloak.dplplat02.dpl.reload.dk
 
   ## @section Gateway API parameters
   ## TLS termination happens at the Gateway listener level, not at the backend service.
