@@ -220,7 +220,7 @@ keycloak:
     ## Use embedded postgres or mariadb instead
     type: postgres
     ## @param database.host Database host (only used when not using embedded database)
-    host: keycloak-ha
+    host: keycloak-cloudnative-pg-rw
     ## @param database.port Database port (only used when not using embedded database, defaults: postgres=5432, mysql/mariadb=3306, mssql=1443)
     port: ""
     ## @param database.schema Database schema
