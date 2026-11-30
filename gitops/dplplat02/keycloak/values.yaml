@@ -228,9 +228,9 @@ keycloak:
     ## @param database.urlProperties Additional database url properties
     urlProperties: ""
     ## @param database.name Database name (only used when not using embedded database)
-    name: keycloak
+    name: app
     ## @param database.username Database username (only used when not using embedded database)
-    username: keycloak
+    username: app
     ## @param database.password Database password (only used when not using embedded database)
     password: ""
     ## @param database.existingSecret Name of existing secret for database credentials (only used when not using embedded database)
