@@ -302,7 +302,7 @@ keycloak:
     ## @param ingress.hosts[0].paths[0].path Path for Keycloak ingress
     ## @param ingress.hosts[0].paths[0].pathType Path type for Keycloak ingress
     hosts:
-      - host: keycloak.dpl.reload.dk
+      - host: keycloak.dplplat02.dpl.reload.dk
         paths:
           - path: /
             pathType: Prefix
