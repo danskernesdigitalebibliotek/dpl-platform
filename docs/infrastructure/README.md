@@ -8,17 +8,17 @@ GitHub environments that makes up a single DPL Platform installation.
 
 ## Directory layout
 
-- [dpladm/](dpladm): a tool used for deploying individual sites. The tools _can_
+- [dpladm/](https://github.com/danskernesdigitalebibliotek/dpl-platform/tree/main/infrastructure/dpladm): a tool used for deploying individual sites. The tools _can_
   be run manually, but the recommended way is via the common infrastructure Taskfile.
-- [environments/](environments): contains a directory for each platform environment.
-- [terraform](terraform): terraform setup and tooling that is shared between
+- [environments/](https://github.com/danskernesdigitalebibliotek/dpl-platform/tree/main/infrastructure/environments): contains a directory for each platform environment.
+- [terraform](terraform/README.md): terraform setup and tooling that is shared between
   environments.
-- [task/](task): Configuration and scripts used by our Taskfile-based automation
+- [task/](https://github.com/danskernesdigitalebibliotek/dpl-platform/tree/main/infrastructure/task): Configuration and scripts used by our Taskfile-based automation
   The scripts included in this directory _can_ be run by hand in an emergency
   but te recommended way to invoke these via task.
-- [Taskfile.yml](Taskfile.yml): the common infrastructure [task](https://taskfile.dev)
+- [Taskfile.yml](https://github.com/danskernesdigitalebibliotek/dpl-platform/blob/main/infrastructure/Taskfile.yml): the common infrastructure [task](https://taskfile.dev)
   configuration. Invoke `task` to get a list of targets. Must be run from within
-  an instance of [DPL shell](../../../dpl-platform/tools/dplsh) unless otherwise
+  an instance of [DPL shell](https://github.com/danskernesdigitalebibliotek/dpl-platform/tree/main/tools/dplsh) unless otherwise
   noted.
 
 ## Platform Environment configurations
@@ -43,7 +43,7 @@ is put in to effect by running the appropiate `task` :
 ## Basic usage of dplsh and an environment configuration
 
 The remaining guides in this document assumes that you work from an instance
-of the [DPL shell](../../../dpl-platform/tools/dplsh). See the
+of the [DPL shell](https://github.com/danskernesdigitalebibliotek/dpl-platform/tree/main/tools/dplsh). See the
 [DPLSH Runbook](../runbooks/using-dplsh.md) for a basic introduction
 to how to use dplsh.
 

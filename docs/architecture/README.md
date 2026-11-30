@@ -1,6 +1,6 @@
 # DPL Platform architecture documentation
 
-- [Architecture Decision Records (ADR)](adr) describes the reasoning behind key
+- [Architecture Decision Records (ADR)](adr/) describes the reasoning behind key
   decisions made during the design and implementation of the platforms
   architecture. These documents stands apart from the remaining documentation in
   that they keep a historical record, while the rest of the documentation is a

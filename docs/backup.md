@@ -13,10 +13,10 @@ for a depiction of its place in the architecture.
 The backup schedule and retention is configured via the individual sites
 `.lagoon.yml`. The file is re-rendered from a template every time the a site is
 deployed. The templates for the different site types can be found as a part
-of [dpladm](../infrastructure/dpladm).
+of [dpladm](https://github.com/danskernesdigitalebibliotek/dpl-platform/tree/main/infrastructure/dpladm).
 
 Refer to the [lagoon documentation on backups](https://docs.lagoon.sh/lagoon/using-lagoon-advanced/backups)
 for more general information.
 
-Refer to any [runbooks](runbooks) relevant to backups for operational instructions
+Refer to any [runbooks](runbooks/) relevant to backups for operational instructions
 on eg. retrieving a backup.

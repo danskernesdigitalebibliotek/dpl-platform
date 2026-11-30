@@ -3,7 +3,7 @@
 When going live with a library site, DNS needs to be updated. Update
 all domain names configured on the site to the IP/name documented in
 [Current Platform
-environments](platform-environments#dns-setup-for-library-sites).
+environments](platform-environments.md#dns-setup-for-library-sites).
 
 A records should point to `20.86.109.250`
 
