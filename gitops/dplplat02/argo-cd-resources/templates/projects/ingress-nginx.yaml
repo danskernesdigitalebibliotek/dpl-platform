@@ -25,3 +25,4 @@ spec:
     warn: false
   sourceRepos:
     - https://github.com/danskernesdigitalebibliotek/dpl-platform.git # git repository
+    - https://ghcr.io/forkline/helm-charts/ingress-nginx
