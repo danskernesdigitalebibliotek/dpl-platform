@@ -3,6 +3,10 @@ ingress-nginx:
   ## Ref: https://github.com/kubernetes/ingress-nginx/blob/main/docs/user-guide/nginx-configuration/index.md
   ##
 
+  global:
+    image:
+      # -- Registry host to pull images from.
+      registry: ghcr.io/forkline
   ## Overrides for generated resource names
   # See templates/_helpers.tpl
   # nameOverride:
@@ -22,31 +26,32 @@ ingress-nginx:
     image:
       ## Keep false as default for now!
       chroot: false
-      registry: registry.k8s.io
+      # registry: ghcr.io/forkline
       image: ingress-nginx/controller
       ## for backwards compatibility consider setting the full image url via the repository value below
       ## use *either* current default registry/image or repository format or installing chart by providing the values.yaml will fail
       ## repository:
-      tag: "v1.10.6"
-      digest: sha256:b6fbd102255edb3ba8e5421feebe14fd3e94cf53d199af9e40687f536152189c
-      digestChroot: sha256:44ceedafc0e04a75521b5d472c1b6b5cc08afb8038b5bbfd79c21d066ccf300e
+      tag: "2026.11.29"
       pullPolicy: IfNotPresent
       runAsNonRoot: true
-      # www-data -> uid 101
+      # -- This value must not be changed using the official image.
+      # uid=101(www-data) gid=82(www-data) groups=82(www-data)
       runAsUser: 101
+      # -- This value must not be changed using the official image.
+      # uid=101(www-data) gid=82(www-data) groups=82(www-data)
+      runAsGroup: 82
       allowPrivilegeEscalation: false
       seccompProfile:
         type: RuntimeDefault
       readOnlyRootFilesystem: false
-    # -- Use an existing PSP instead of creating one
-    existingPsp: ""
     # -- Configures the controller container name
     containerName: controller
     # -- Configures the ports that the nginx-controller listens on
     containerPort:
       http: 80
       https: 443
-    # -- Will add custom configuration options to Nginx https://kubernetes.github.io/ingress-nginx/user-guide/nginx-configuration/configmap/
+    # -- Global configuration passed to the ConfigMap consumed by the controller. Values may contain Helm templates.
+    # Ref.: https://kubernetes.github.io/ingress-nginx/user-guide/nginx-configuration/configmap/
     config:
       # Setup a json-based access-log.
       # We use $proxy_add_x_forwarded_for as remote_addr as we're behind a load-
@@ -62,7 +67,6 @@ ingress-nginx:
       # and https://github.com/uselagoon/lagoon-images/blob/main/images/nginx/nginx.conf#L81
       proxy-body-size: "2048m"
       proxy-buffer-size: 32k
-      use-http2: "false"
     # -- Annotations to be added to the controller config configuration configmap.
     configAnnotations: {}
     # -- Will add custom headers before sending traffic to backends according to https://github.com/kubernetes/ingress-nginx/tree/main/docs/examples/customization/custom-headers
@@ -87,6 +91,8 @@ ingress-nginx:
     # By default, while using host network, name resolution uses the host's DNS. If you wish nginx-controller
     # to keep resolving names inside the k8s network, use ClusterFirstWithHostNet.
     dnsPolicy: ClusterFirst
+    # -- Instruct the kubelet to use the named RuntimeClass to run the pod
+    runtimeClassName: ""
     # -- Bare-metal considerations via the host network https://kubernetes.github.io/ingress-nginx/deploy/baremetal/#via-the-host-network
     # Ingress status was blank because there is no Service exposing the Ingress-Nginx Controller in a configuration using the host network, the default --publish-service flag used in standard cloud setups does not apply
     reportNodeInternalIp: false
@@ -99,6 +105,10 @@ ingress-nginx:
     # -- This configuration enables Topology Aware Routing feature, used together with service annotation service.kubernetes.io/topology-mode="auto"
     # Defaults to false
     enableTopologyAwareRouting: false
+    # -- This configuration disable Nginx Controller Leader Election
+    disableLeaderElection: false
+    # -- Duration a leader election is valid before it's getting re-elected, e.g. `15s`, `10m` or `1h`. (Default: 30s)
+    electionTTL: ""
     # -- This configuration defines if Ingress Controller should allow users to set
     # their own *-snippet annotations, otherwise this is forbidden / dropped
     # when users add those annotations.
@@ -141,10 +151,19 @@ ingress-nginx:
       # Ingress creation gets rejected if there are multiple default IngressClasses.
       # Ref: https://kubernetes.io/docs/concepts/services-networking/ingress/#default-ingress-class
       default: false
+      # -- Annotations to be added to the IngressClass resource.
+      annotations: {}
       # -- Controller of the IngressClass. An Ingress Controller looks for IngressClasses it should reconcile by this value.
       # This value is also being set as the `--controller-class` argument of this Ingress Controller.
       # Ref: https://kubernetes.io/docs/concepts/services-networking/ingress/#ingress-class
       controllerValue: k8s.io/ingress-nginx
+      # -- Aliases of this IngressClass. Creates copies with identical settings but the respective alias as name.
+      # Useful for development environments with only one Ingress Controller but production-like Ingress resources.
+      # `default` gets enabled on the original IngressClass only.
+      aliases: []
+      # aliases:
+      # - nginx-alias-1
+      # - nginx-alias-2
       # -- A link to a custom resource containing additional configuration for the controller.
       # This is optional if the controller consuming this IngressClass does not require additional parameters.
       # Ref: https://kubernetes.io/docs/concepts/services-networking/ingress/#ingress-class
