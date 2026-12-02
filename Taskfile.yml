@@ -1,0 +1,38 @@
+version: "3"
+
+vars:
+  DRAWIO_EXPORT_VERSION: 4.1.0
+
+tasks:
+  _mkdir:
+    cmds:
+      - mkdir -p diagrams/render-png
+      - mkdir -p diagrams/render-svg
+
+  clean:
+    desc: Delete all rendered diagrams
+    cmds:
+      - rm -fr diagrams/render-png
+      - rm -fr diagrams/render-svg
+
+  render:
+    desc: Render all diagrams
+    cmds:
+      - task: render:drawio
+
+  render:drawio:
+    desc: Render svg and png versions drawio diagrams
+    deps: [_mkdir]
+    cmds:
+      - |
+        docker run \
+          -v "${PWD}/diagrams:/data" rlespinasse/drawio-export:{{.DRAWIO_EXPORT_VERSION}} --remove-page-suffix --format png --output render-png --scale 2
+
+      - |
+        docker run \
+          -v "${PWD}/diagrams:/data" rlespinasse/drawio-export:{{.DRAWIO_EXPORT_VERSION}} --remove-page-suffix --format svg --output render-svg --scale 2
+
+  check:sidebars:
+    desc: Check that every doc is linked from its _sidebar.md, and that all sidebar links resolve.
+    cmds:
+      - ../.github/scripts/docs-check-sidebars.sh .
