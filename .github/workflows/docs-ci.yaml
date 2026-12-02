@@ -1,0 +1,23 @@
+name: Docs / CI
+
+on:
+  pull_request:
+    paths:
+      - 'docs/**'
+      - '.github/scripts/docs-check-sidebars.sh'
+      - '.github/workflows/docs-ci.yaml'
+
+concurrency:
+  group: ${{ github.repository_id }}-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  sidebars:
+    name: Docs / Check sidebars
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v7
+      - name: Check that every doc is linked from its sidebar
+        run: .github/scripts/docs-check-sidebars.sh

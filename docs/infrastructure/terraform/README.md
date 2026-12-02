@@ -8,7 +8,32 @@ use of terraform.
 The setup keeps a single terraform-state pr. environment. Each state is kept as
 separate blobs in a Azure Storage Account.
 
-![Overview of the Terraform setup](../../docs/diagrams/render-png/terraform_overview.png)
+```mermaid
+flowchart LR
+  ci([Continuous Integration])
+  ops([Operator])
+  tf[Terraform]
+
+  subgraph sub[Subscription]
+    subgraph rgterra[Resource Group: Terraform]
+      subgraph sa[Storage account]
+        tfstate[(Terraform state)]
+      end
+      subgraph kv[Key Vault]
+        storagekey[(Storage Account Key)]
+      end
+    end
+    subgraph rgmain[Resource Group: Main]
+      resources[Resources...]
+    end
+  end
+
+  ops -->|Uses| tf
+  ci -->|Uses| tf
+  tf <-->|1: Unlocks storage account key| storagekey
+  tf <-->|2: Reads state| tfstate
+  tf -->|3: Provisions resources and reconciles state| rgmain
+```
 
 Access to the storage account is granted via a Storage Account Key which is
 kept in a Azure Key Vault in the same resource-group. The key vault, storage account
@@ -73,39 +98,39 @@ Consult the general [environment documentation](../../platform-environments.md)
 for descriptions on which resources you can expect to find in an environment and
 how they are used.
 
-Consult the [environment overview](environments/README.md) for an overview of
+Consult the [environment overview](https://github.com/danskernesdigitalebibliotek/dpl-platform/blob/main/infrastructure/environments/README.md) for an overview of
 environments.
 
 ### DPL Platform Infrastructure Module
 
-The [dpl-platform-environment](./dpl-platform-environment) Terraform module
+The [dpl-platform-environment](https://github.com/danskernesdigitalebibliotek/dpl-platform/tree/main/infrastructure/terraform/modules/dpl-platform-environment) Terraform module
 provisions all resources that are required for a single DPL Platform Environment.
 
-Inspect [variables.tf](./dpl-platform-environment/variables.tf) for a description
+Inspect [variables.tf](https://github.com/danskernesdigitalebibliotek/dpl-platform/blob/main/infrastructure/terraform/modules/dpl-platform-environment/variables.tf) for a description
 of the required module-variables.
 
-Inspect [outputs.tf](./dpl-platform-environment/outputs.tf) for a list of outputs.
+Inspect [outputs.tf](https://github.com/danskernesdigitalebibliotek/dpl-platform/blob/main/infrastructure/terraform/modules/dpl-platform-environment/outputs.tf) for a list of outputs.
 
 Inspect the individual module files for documentation of the resources.
 
 The following diagram depicts (amongst other things) the provisioned resources.
-Consult the [platform environment documentation](../../../../docs/platform-environment.md)
+Consult the [platform environment documentation](../../architecture/platform-environment-architecture.md)
 for more details on the role the various resources plays.
-![The Azure infrastructure](../../docs/diagrams/render-png/dpl-platform-azure.png)
+![The Azure infrastructure](../../diagrams/render-png/dpl-platform-azure.png)
 
 ### DPL Platform Site Environment Module
 
-The [dpl-platform-env-repos](./dpl-platform-env-repos) Terraform module provisions
+The [dpl-platform-env-repos](https://github.com/danskernesdigitalebibliotek/dpl-platform/tree/main/infrastructure/terraform/modules/dpl-platform-env-repos) Terraform module provisions
 the GitHub Git repositories that the platform uses to integrate with Lagoon. Each
 site hosted on the platform has a registry.
 
-Inspect [variables.tf](./dpl-platform-env-repos/variables.tf) for a description
+Inspect [variables.tf](https://github.com/danskernesdigitalebibliotek/dpl-platform/blob/main/infrastructure/terraform/modules/dpl-platform-env-repos/variables.tf) for a description
 of the required module-variables.
 
-Inspect [outputs.tf](./dpl-platform-env-repos/outputs.tf) for a list of outputs.
+Inspect [outputs.tf](https://github.com/danskernesdigitalebibliotek/dpl-platform/blob/main/infrastructure/terraform/modules/dpl-platform-env-repos/outputs.tf) for a list of outputs.
 
 Inspect the individual module files for documentation of the resources.
 
 The following diagram depicts how the module gets its credentials for accessing
 GitHub and what it provisions.
-![Provisioning Github infrastructure](../../docs/diagrams/render-png/github-environment-repositories.png)
+![Provisioning Github infrastructure](../../diagrams/render-png/github-environment-repositories.png)

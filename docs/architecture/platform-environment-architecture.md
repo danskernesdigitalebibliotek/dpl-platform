@@ -8,8 +8,8 @@ which gives us a platform for hosting library sites.
 An environment is created in two separate stages. First all required
 infrastructure resources are provisioned, then a semi-automated deployment
 process carried out which configures all the various software-components that
-makes up an environment. Consult the relevant [runbooks](../runbooks) and the
-[DPL Platform Infrastructure](../../infrastructure) documents for the
+makes up an environment. Consult the relevant [runbooks](../runbooks/) and the
+[DPL Platform Infrastructure](../infrastructure/) documents for the
 guides on how to perform the actual installation.
 
 This document describes all the parts that makes up a platform environment
@@ -24,7 +24,7 @@ raging from the infrastructure to the sites.
 ## Azure Infrastructure
 
 All resources of a Platform environment is contained in a single Azure Resource
-Group. The resources are provisioned via a [Terraform setup](../../dpl-platform/infrastructure/README.md)
+Group. The resources are provisioned via a [Terraform setup](../infrastructure/terraform/README.md)
 that keeps its resources in a separate resource group.
 
 The overview of current platform environments along with the various urls and
@@ -65,7 +65,7 @@ Essential configurations such as the urls for the site can be found [in the wiki
 The following sections will describe the overall role of the component and how
 it integrates with other components. For more details on how the component is
 configured, consult the corresponding values-file for the component found in
-the individual [environments](../infrastructure/environments) configuration
+the individual [environments](https://github.com/danskernesdigitalebibliotek/dpl-platform/tree/main/infrastructure/environments) configuration
 folder.
 
 ![Depiction of the support workloads in the cluster](../diagrams/render-png/cluster-support-workloads.png)
@@ -182,6 +182,6 @@ The configuration of each repository is reconciled each time a site is created,
 
 ### Deployment
 
-Releases of DPL CMS are deployed to sites via the [dpladm](../../infrastructure/dpladm)
+Releases of DPL CMS are deployed to sites via the [dpladm](https://github.com/danskernesdigitalebibliotek/dpl-platform/tree/main/infrastructure/dpladm)
 tool. It consults the `sites.yaml` file for the environment and performs any
 needed deployment.

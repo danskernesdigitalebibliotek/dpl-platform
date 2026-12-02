@@ -10,7 +10,7 @@ Release URL: <https://github.com/uselagoon/lagoon/releases>
 Upgrade Docs URL:
 Expect downtime: Highly likely
 Time to do: Unknown at the time of writing (most likely a day the first time)
-Runbook: [Upgrading Lagoon](./runbooks/upgrading-lagoon.md)
+Runbook: [Upgrading Lagoon](runbooks/upgrade-lagoon.md)
 Notes:
 
 ## AKS
@@ -72,7 +72,7 @@ Release URL: <https://github.com/kubernetes/ingress-nginx/releases>
 Upgrade Docs URL: <https://kubernetes.github.io/ingress-nginx/deploy/upgrade/#with-helm>
 Expect downtime: Highly likely
 Time to do: Unkonwn
-Runbook: [Upgrading Nginx-ingresss](./runbooks/upgrading-support-workloads#ingress-nginx)
+Runbook: [Upgrading Nginx-ingresss](./runbooks/upgrading-support-workloads.md#ingress-nginx)
 Notes:
 
 ### K8up

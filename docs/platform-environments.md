@@ -18,7 +18,7 @@
 IP: 20.86.109.250
 CNAME: cluster-1.folkebibliotekernescms.dk
 
-(See [DNS](./dns) for setup)
+(See [DNS](dns.md) for setup)
 
 ### Lagoon CLI configuration
 

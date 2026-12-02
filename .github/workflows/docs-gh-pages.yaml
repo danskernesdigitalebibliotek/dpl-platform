@@ -1,0 +1,32 @@
+name: Docs / GitHub Pages
+
+# Publish docs/ to the gh-pages branch, served at
+# https://danskernesdigitalebibliotek.github.io/dpl-platform/.
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'docs/**'
+      - '.github/workflows/docs-gh-pages.yaml'
+  # For publishing by hand, e.g. the first time.
+  workflow_dispatch:
+
+concurrency:
+  group: ${{ github.workflow }}
+  cancel-in-progress: true
+
+jobs:
+  github-pages:
+    name: Docs / Publish to GitHub Pages
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+      - name: Publish docs to GitHub Pages
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./docs

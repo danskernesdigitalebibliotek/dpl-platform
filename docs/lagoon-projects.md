@@ -6,7 +6,7 @@ sites of a slightly different nature.
 ## Development sites
 
 Development sites set up [directly in
-Lagoon](./runbooks/add-generic-site-to-platform/). These usually
+Lagoon](runbooks/add-generic-site-to-platform.md). These usually
 automatically build select branches and pull requests and are
 primarily for testing in development.
 
@@ -16,7 +16,7 @@ sharing system).
 
 ## Production/staging sites
 
-Sites managed by +[`sites.yml`](./runbooks/add-library-site-to-platform/). This process
+Sites managed by +[`sites.yml`](runbooks/add-library-site-to-platform.md). This process
 creates a GIT repository in the
 [`danishpubliclibraries`](https://github.com/danishpubliclibraries/)
 GitHub organization. These repositories is then updated when running

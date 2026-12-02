@@ -6,7 +6,7 @@ platform-operators for all cli operations.
 ## When to use
 
 Whenever you perform any administrative actions on the platform. If you want
-to know more about the shell itself? Refer to [tools/dplsh](../../tools/dplsh).
+to know more about the shell itself? Refer to [tools/dplsh](https://github.com/danskernesdigitalebibliotek/dpl-platform/tree/main/tools/dplsh).
 
 ## Prerequisites
 
@@ -14,13 +14,13 @@ to know more about the shell itself? Refer to [tools/dplsh](../../tools/dplsh).
 - [jq](https://stedolan.github.io/jq/download/)
 - Bash 4 or newer
 - An authorized Azure `az` cli. The version should match the version found in
-  `FROM mcr.microsoft.com/azure-cli:version` in the [dplsh Dockerfile](../../tools/dplsh/Dockerfile)
+  `FROM mcr.microsoft.com/azure-cli:version` in the [dplsh Dockerfile](https://github.com/danskernesdigitalebibliotek/dpl-platform/blob/main/tools/dplsh/Dockerfile)
   You can choose to authorize the az cli from within dplsh, but your session
   will only last as long as the shell-session. The use you authorize as must
-  have permission to read the Terraform state from the [Terraform setup](../../infrastructure/terraform/README.md#terraform-setups)
+  have permission to read the Terraform state from the [Terraform setup](../infrastructure/terraform/README.md#the-terraform-setup)
   , and Contributor permissions on the [environments](../platform-environments.md)
   resource-group in order to provision infrastructure.
-- `dplsh.sh` symlinked into your path as `dplsh`, see [Launching the Shell](../../tools/dplsh/README.md#launching-the-shell)
+- `dplsh.sh` symlinked into your path as `dplsh`, see [Launching the Shell](https://github.com/danskernesdigitalebibliotek/dpl-platform/blob/main/tools/dplsh/README.md#launching-the-shell)
   (optional, but assumed below)
 
 ## Procedure

@@ -43,6 +43,16 @@ be especially aware of.
 ### Markdown
 
 - Markdown must be formatted with [prettier](https://prettier.io/).
+- The docs in `docs/` are rendered with [docsify](https://docsify.js.org/)
+  from `docs/index.html` and published to GitHub Pages. Navigation is not
+  generated: add every new doc to `docs/_sidebar.md`. Sidebar links are
+  absolute from `docs/` (`/runbooks/using-dplsh.md`); links inside docs stay
+  relative. Run `task -C docs check:sidebars` to check.
+- The docs site only contains `docs/`, so link to code elsewhere in the
+  repository with absolute GitHub links.
+- Write new diagrams in [Mermaid](https://mermaid.js.org/) as a fenced
+  `mermaid` code block in the Markdown file. GitHub and the docs site both
+  render it.
 
 ## Code comments
 

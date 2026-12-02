@@ -27,7 +27,7 @@ the numbers in the script below).
 
 Your first step should be to secure any backups you think might be relevant to
 archive. Whether this step is necessary depends on the site. Consult the
-[Retrieve and Restore backups](retrieve-restore-backups.md) runbook for the
+[Retrieve and Restore backups](retrieve-restore-backup.md) runbook for the
 operational steps.
 
 ### 2. Remove the project from Lagoon
