@@ -118,7 +118,7 @@ ingress-nginx:
     # dev environments from being indexed by search engines. See:
     # https://kubernetes.github.io/ingress-nginx/user-guide/nginx-configuration/configmap/#allow-snippet-annotations
     # https://docs.lagoon.sh/using-lagoon-the-basics/going-live/#production-environment
-    allowSnippetAnnotations: true
+    allowSnippetAnnotations: false
     # -- Required for use with CNI based kubernetes installations (such as ones set up by kubeadm),
     # since CNI and hostport don't mix yet. Can be deprecated once https://github.com/kubernetes/kubernetes/issues/23920
     # is merged
