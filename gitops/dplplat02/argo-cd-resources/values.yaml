@@ -62,11 +62,6 @@ apps:
     namespace: alloy
     automated: true
 
-  - name: minio
-    project: minio
-    namespace: minio
-    automated: false
-
   - name: minio-2
     project: minio-2
     namespace: minio-2
