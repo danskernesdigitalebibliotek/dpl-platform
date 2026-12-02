@@ -859,7 +859,7 @@ ingress-nginx:
         securityContext: {}
       # Use certmanager to generate webhook certs
       certManager:
-        enabled: false
+        enabled: true
         # self-signed root certificate
         rootCert:
           # default to be 5y
