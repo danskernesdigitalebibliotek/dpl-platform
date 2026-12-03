@@ -15,10 +15,10 @@ spec:
         name: b4r-credentials
         key: secret-access-key
     repoPasswordSecretRef:
-      name: backup-repo
-      key: password
+      name: baas-repo-pw
+      key: repo-pw
   backup:
-    schedule: '24 11 3 * *'
+    schedule: '27 11 3 * *'
     failedJobsHistoryLimit: 2
     successfulJobsHistoryLimit: 2
     # optional
