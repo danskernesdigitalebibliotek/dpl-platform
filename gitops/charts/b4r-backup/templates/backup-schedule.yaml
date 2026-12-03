@@ -6,8 +6,8 @@ metadata:
 spec:
   backend:
     s3:
-      endpoint: http://hoth.v2v.dk
       bucket: DDF
+      endpoint: https://hoth.v2v.dk
       accessKeyIDSecretRef:
         name: b4r-credentials
         key: access-key-id
