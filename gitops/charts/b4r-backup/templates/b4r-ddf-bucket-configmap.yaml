@@ -8,4 +8,4 @@ data:
 kind: ConfigMap
 metadata:
   name: b4r-ddf-bucket
-  namespace: k8up-v2
+  namespace: {{ .Release.Namespace }}
