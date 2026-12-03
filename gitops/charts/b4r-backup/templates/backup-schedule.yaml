@@ -18,7 +18,7 @@ spec:
       name: backup-repo
       key: password
   backup:
-    schedule: '1 1 1 * *'
+    schedule: '24 11 3 * *'
     failedJobsHistoryLimit: 2
     successfulJobsHistoryLimit: 2
     # optional
