@@ -18,7 +18,7 @@ spec:
       name: baas-repo-pw
       key: repo-pw
   backup:
-    schedule: '27 11 3 * *'
+    schedule: '44 11 3 * *'
     failedJobsHistoryLimit: 2
     successfulJobsHistoryLimit: 2
     # optional
