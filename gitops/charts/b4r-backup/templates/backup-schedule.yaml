@@ -18,7 +18,7 @@ spec:
       name: b4r-repo-password
       key: password
   backup:
-    schedule: '28 14 3 * *'
+    schedule: '44 14 3 * *'
     failedJobsHistoryLimit: 2
     successfulJobsHistoryLimit: 2
     # optional

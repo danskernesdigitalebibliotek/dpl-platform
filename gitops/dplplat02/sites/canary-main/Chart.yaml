@@ -9,5 +9,5 @@ dependencies:
     version: 0.0.1
     repository: oci://ghcr.io/danskernesdigitalebibliotek/dpl-platform/charts
   - name: b4r-backup
-    version: 0.0.13
+    version: 0.0.14
     repository: oci://ghcr.io/danskernesdigitalebibliotek/dpl-platform/charts
