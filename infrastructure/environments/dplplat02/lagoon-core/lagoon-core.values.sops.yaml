@@ -1,19 +1,19 @@
 # These values must be set on install, as they don't have sensible defaults.
 #ENCRYPT
-harborAdminPassword: ENC[AES256_GCM,data:OqEMEBSQ0gyC/u/1U/KiGElKCfo=,iv:MSpJ0TGYOLiJwAjKFl5Puxj7p0CW84tAPaYHHLkrJms=,tag:KLmdvEwoe+aXrlXoGfU1qA==,type:str]
+harborAdminPassword: ENC[AES256_GCM,data:QNpqGy/6VgWhJTO5smhOnU/XE6c=,iv:rsRWzLCHGYtNwgumsNmaXJwYMN9jxGGnY6YdGpDWg6Y=,tag:Pb+Rda2WcAboBQ5M8hGunA==,type:str]
 elasticsearchURL: none
 harborURL: https://habor.lagoon.dplplat02.dpl.reload.dk
 kibanaURL: none
 #ENCRYPT
-s3BAASSecretAccessKey: ENC[AES256_GCM,data:eiCfnMYSUCjPWoRXHZOsXYVYDKqYI3LxQNE=,iv:S4DTplmJEwaoF4vlkIo9XoXiyExfPu2wP177tbkpEYo=,tag:tH2T2uLtijZLXXmiF7q7ng==,type:str]
+s3BAASSecretAccessKey: ENC[AES256_GCM,data:U/9On0mpjBEGzfGelPcwKYykmvtT1MqahUU=,iv:KlxerpHYPaOJXN4ig/I783Ez7q4/G2ESSx5bxbATo3Y=,tag:FY19Rotfa263muzIyyDhaQ==,type:str]
 #ENCRYPT
-s3BAASAccessKeyID: ENC[AES256_GCM,data:MZsp9MCEy0UiDf7Yb9v/h03s9ajptlasiMU=,iv:+kzvACsj6+gWBHWxA62eWQkSM2IcEC23E9kr2KxuGgc=,tag:oWmnFCXYirSBWGFp4croJg==,type:str]
+s3BAASAccessKeyID: ENC[AES256_GCM,data:2aHYE7D2lkY1OtTn0a6sL316yhrrFKmEBLo=,iv:GvM1y4kMEg2DsfZryPfnW4yQseaUEPRt8uX+Oc4bbwo=,tag:0c0EE9zOaXgDHIsd4QpGHg==,type:str]
 #ENCRYPT
-s3FilesAccessKeyID: ENC[AES256_GCM,data:rqCft1U7taAQtD4CCCHLoel4HKCpjo3dSEs=,iv:vM/+cOARpHCZkjWV//dfNz8ppmDNnKT/LvYQB1nsnTU=,tag:kj9Zk8VUfrCaaSD5AieKnQ==,type:str]
+s3FilesAccessKeyID: ENC[AES256_GCM,data:bU2TPsOCHJ2pw3/LXkv77zKrTjnbAZQsgmA=,iv:jnhki7f7X38zChxa+7PSCG8poOReVbM3jZgS4cUGsXg=,tag:txGLMG1SuOJzSjSFbXN8mA==,type:str]
 s3FilesBucket: lagoon-files-bucket
 s3FilesHost: https://files3.lagoon.dplplat02.dpl.reload.dk
 #ENCRYPT
-s3FilesSecretAccessKey: ENC[AES256_GCM,data:o8dHoZQ/WXhScxH3nrOFZRiGOh6yUz4lENo=,iv:Vvj6PjX1hNkIZMzMAx8+BSxVlJeo/fN78f34RPbe/zI=,tag:EmCzhswDY3CpddAyJH7AwQ==,type:str]
+s3FilesSecretAccessKey: ENC[AES256_GCM,data:agmvRQYP+PWMYk74MGT7ZVyU4aiV/D/MuFU=,iv:+H9cazuIUIN8LKsj07rA76qjTWSqtsr2mx4gdwR9qmk=,tag:6CCJIFshLd08uj1bf+DwGg==,type:str]
 # These values are optional.
 # overwriteActiveStandbyTaskImage:
 # overwriteProjectcloneTaskImage:
@@ -37,44 +37,44 @@ s3FilesSecretAccessKey: ENC[AES256_GCM,data:o8dHoZQ/WXhScxH3nrOFZRiGOh6yUz4lENo=
 # lagoonWebhookURL: https://webhook-handler.example.com
 # These values are randomly generated on install if not otherwise defined.
 #ENCRYPT
-apiDBPassword: ENC[AES256_GCM,data:T4Lb4/BD3SXL3wNYM4A1OEJ0rm7CTiTiKmOLjs06,iv:Ztb27HYaT0KjOmBW7aly6py94tBhR9iTHOSgHBZswIM=,tag:FnZzjoQ1mtNuzkuoMsqSmA==,type:str]
+apiDBPassword: ENC[AES256_GCM,data:WUCQawj6Y5+mn3a6LTmoS7hD2rkBOZqUSHpAMvXW,iv:1yYHQXuPB7cUNmMcSxN+m8wSY0W5NHoRVXxrGvdsRUc=,tag:WzvZSoCZoNzP3wRSl0bEog==,type:str]
 #ENCRYPT
-jwtSecret: ENC[AES256_GCM,data:ccTr2Viq7o1aQupuR2jchvZGqe5pnJEZsG0fhKFf,iv:b2bKDlRxDb/vSLvWE3Mo8jAZq72VVIs1A1mIUkJmtBw=,tag:dakUDZtOQD9AMskygsQDEQ==,type:str]
+jwtSecret: ENC[AES256_GCM,data:hcuERXYSMfaSbt+6xD1ZowaPhJnqfFGE5jDchkwJ,iv:m35UtsEFLzbbds0m3tkueih/xRpcZomiAUzJvHq6mWM=,tag:X5n9cixveLFlqLuk5G9p0Q==,type:str]
 #ENCRYPT
-keycloakAdminPassword: ENC[AES256_GCM,data:PFEuZo+uD5C5GT+LyDvlQA==,iv:R24VM/9d1AcdWJWGCjCKw2IdbA0bHdn/AFFKAO95DVA=,tag:DwEzI5nRu6mFwQD1ViNUjg==,type:str]
+keycloakAdminPassword: ENC[AES256_GCM,data:f4YcFkgV1VU8yRGgkou0hQ==,iv:K41XBu2oh9mmuD7XOtwHL2nNPg/A81mnAtJ0e3sdjWk=,tag:odQKcZFmG+bGZKeK1Y9yaw==,type:str]
 #ENCRYPT
-keycloakAPIClientSecret: ENC[AES256_GCM,data:MkGLA2X6V0u5kFq2dkr9rMPWCObhMH3W/Ijnp0Fb,iv:c40wiboy1vM2/+9R467jAHPqTYcxuYJdsP96wZZal0g=,tag:oxlFP9m2Hbi2pf6MX0p0Sw==,type:str]
+keycloakAPIClientSecret: ENC[AES256_GCM,data:KJz7hetURDc7+qvD2FgLvDfxfmLBJvueb0apcIJP,iv:QW6XuFYnT/xqq6NsZTRlMXFxUgwmC85Vk48HSFYUZDg=,tag:bTLaoDILmJeFLosV1Y+Qlg==,type:str]
 #ENCRYPT
-keycloakAuthServerClientSecret: ENC[AES256_GCM,data:fXSlyccmo8IQFqD6aF/PVsxpCgZ8F8vnNWvtF6Xt,iv:JyDfv+tbvpFxoApZ13W71wxrG355mFscvWreiNeFdfE=,tag:vqAl7RzPP3UED+ZJCfavIw==,type:str]
+keycloakAuthServerClientSecret: ENC[AES256_GCM,data:QcgfUqSDvBMt1p5yOCokFOC3SUxGzYP7QyHuwpfR,iv:fYEgG+3BteKsX5kf21JpjOvmjKAd30UylMfS7QYvVOs=,tag:jQo96jHwpAcJ/cXmIGr8wA==,type:str]
 #ENCRYPT
-keycloakDBPassword: ENC[AES256_GCM,data:CAscAIBxvk/jm/C01XzLJaQioCYDUfb4KeMDHcMZ,iv:ZzjrcMY7Yjb1LFQ+1Sr+izUV2+CL5wSSNE9v2vmxBNo=,tag:wtZJGnC0zmKZsaTQZfJCZw==,type:str]
+keycloakDBPassword: ENC[AES256_GCM,data:0dTJ1eQ3WULiJz096/SoLrYNBxRfnaRZjL9yE+dr,iv:JTSsvcnSjklmnRkh96wVWIK5f6cTz0lEWL0T4XmHKX4=,tag:y5XM3l8k8dvdQci+JHgvMg==,type:str]
 #ENCRYPT
-keycloakLagoonAdminPassword: ENC[AES256_GCM,data:ppe5HpJByQtkp/Yc+jJ/aM1UNv+2GJT2l7h2D/4y,iv:2jb93sJWTwiZG/4r+Bt2EPUkXjazPVqQQ0LHintnGjA=,tag:5B23QXYb4web3rlpv+G7pg==,type:str]
+keycloakLagoonAdminPassword: ENC[AES256_GCM,data:I0XRL2Sh+6owY0ZNgyMcVP70Re0T4XM2xf6gRV9P,iv:VgdJSZCTmNsBctG6X7HlOKMzVvhYEH2Oaj/5LLYO38I=,tag:+xhuFw65p8wh0ZWFLMtQeQ==,type:str]
 #ENCRYPT
-logsDBAdminPassword: ENC[AES256_GCM,data:d9/fUagYtT9wu0y2uA78XXKodC9QEfxsBX9UhWuw,iv:fhdZ1sOYyTTjFUlOAymjxGyq5k3MXCq+aiAm11g2+/8=,tag:WjHe3RN546CHrv1mMUm3FA==,type:str]
+logsDBAdminPassword: ENC[AES256_GCM,data:Kynh1GZQw1G+KbQ/WzQdJY4eiwtYtKrg0v+Ko9FG,iv:8syUb3svWbAf3F8oaxPFrIk4HOKAVGrHmDXPyG0WP3Q=,tag:uyg9md3GuTOXc8rgZdx0JA==,type:str]
 #ENCRYPT
-keycloakLagoonOpensearchSyncClientSecret: ENC[AES256_GCM,data:92GT+Ef5jDsgNGAFW/rmSQMrRuwO21vUgfmyufty,iv:LKUOEjnV7aLICKpjjXTO/PWJ50AlrnhADiHsiO2q4mQ=,tag:KIJXOg2CSPe9k+hdB9etcQ==,type:str]
+keycloakLagoonOpensearchSyncClientSecret: ENC[AES256_GCM,data:0paTTkIH+TK/BqopVhaNtm5S2FYifFzyNpRL2vnq,iv:D8hfaiH5QX5hTgOkDND7I8yDapAiHLurDNDjJp8akGM=,tag:PJUTZJTTS1kyKdGhf25Uxg==,type:str]
 #ENCRYPT
-keycloakServiceAPIClientSecret: ENC[AES256_GCM,data:kOKxsE8dXcaUYzxhgPP5Wtk0kafEr7cYG0JUw3Mj,iv:v7yweQXdM4UoliWwMmcihJjISmozovMb8xKrsGZiJAg=,tag:j+OSk38i4/aVnRGKnbNsQQ==,type:str]
+keycloakServiceAPIClientSecret: ENC[AES256_GCM,data:pyOf9AviAlTyna9Po5xoi4XexG+m77C0sQpRXMdo,iv:p3MqfAQvfWvAhJSUZRUmE6AUIUzk2BMaXP/UHCHNcuo=,tag:N6exlDxIPZxu/765/Bqtpg==,type:str]
 #ENCRYPT
-rabbitMQPassword: ENC[AES256_GCM,data:DqoxB5Dv2Z1M4iAidBEfdjRO5gn3GO//USs2k6ot,iv:Q39pAaQUwVKYxu3fLoBjfM8wRXymWx/aq3vR6KP51lg=,tag:mJAEn1+2EqpVTI2oWSdn8g==,type:str]
+rabbitMQPassword: ENC[AES256_GCM,data:eMTbKKs2uq3kAlUegpf0q6bSt9Dw4SMUtZVYb+Hi,iv:9vSclDNiJmONEzMfN3oksms030QIUMAp9JNI8Y4bieo=,tag:Qy38Ysi3kd/2zYM/rWn/6A==,type:str]
 #ENCRYPT
-redisPassword: ENC[AES256_GCM,data:KHItBeJqbB70C4b3KNyYauqwrVyER77mX08gAdkr,iv:l1YwAFjzMntmU4OnowWr9yxpp7hhTQGGf8qckDeFD5Y=,tag:l2AHQgFrm15dpuMQI7D+7w==,type:str]
+redisPassword: ENC[AES256_GCM,data:z/itTMA8eBDL05UhQJtk77xzfzAkjfgatcxfU0pP,iv:ncYUaHAt2xIsS+fTX6Hpwhl/ZeTYe69JlG6CBBYXaZ8=,tag:pYZtvWYcpetGVLb2OTDtuw==,type:str]
 k8upBackupBucketName: lagoon-backup
 # uiAuthSecret:
 # This value is set to match jwtSecret on existing installs if not defined.
 # It should only ever be set here for backwards compatibility.
 #ENCRYPT
-projectSeed: ENC[AES256_GCM,data:UzCinLh/qGveey3k8ThREtH6dLSvR+pfcfEOYgIr,iv:QOuP3i4fxkb9nVe/OLTO9BS+iQQnylTTADHG5Gk545A=,tag:rmLNQjkVbV12xAEFK3Q6Vw==,type:str]
+projectSeed: ENC[AES256_GCM,data:dfVC3r7wDLqj1H/56NBZ8CrWboLZjit5A46F56GK,iv:ali8VdokZ0mCGfJ5GgB9zUBu+ra/EQwzeYGKs6dsuiI=,tag:Py4zI7VMIiCmMkh0eV3bOg==,type:str]
 # Set these values to automatically create an initial user or an initialOrganization
 # upon install of the Lagoon Core helm chart. Either 'lagoonSeedOrganization' or both
 # 'lagoonSeedUsername' and 'lagoonSeedPassword' must be set to trigger this feature.
 # The script that is run also assumes that both keycloakFrontEndURL and lagoonAPIURL are set correctly.
 lagoonSeedOrganization: Danish Public Libraries
 #ENCRYPT
-lagoonSeedUsername: ENC[AES256_GCM,data:goJg1cJM,iv:CGD0jwn5SFVCmMMsEEza4b5mjyxSbarNgtvmoDEiR1c=,tag:6+two6xlh0NCh5hplBDttw==,type:str]
+lagoonSeedUsername: ENC[AES256_GCM,data:QkB8b+om,iv:qpJLWX8QcNLcXhtF29naSJEGISsSe6LWXZYp342N+uA=,tag:Af84NoeTExckkKUVD8adFA==,type:str]
 #ENCRYPT
-lagoonSeedPassword: ENC[AES256_GCM,data:4FqnSDnhq+YQi6bRmxrHxio4N47JWqT5nEgsFQ4W,iv:UtaeG/3Q37r2MkorV/qesO1rQ+DcV9nf6a+jVlbDQ0A=,tag:0ClR3GGl7/1tRUdoKDFD/w==,type:str]
+lagoonSeedPassword: ENC[AES256_GCM,data:z9r7wC57B5WlBALmhqK9ypvjvdsUX25Q4Dib6xW/,iv:84iet7XtuOoP9diuTqaQWBk+onNx/3sCXpR28obqAPc=,tag:rmw4hzok878e8SzX2o0/IA==,type:str]
 # these are used to configure database credentils if using external databases.
 # configure external database usage under `apiDB.useExternal` and `keycloakDB.useExternal`
 # `apiDBPassword` and `keycloakDBPassword` will be automatically generated if `useExternal: false`
@@ -96,7 +96,7 @@ imagePullSecrets: []
 rabbitMQUsername: lagoon
 k8upS3Endpoint: ""
 #ENCRYPT
-keycloakAdminUser: ENC[AES256_GCM,data:JSJCTWc=,iv:U0Tulco/utAw2qUiKBKUH/wdgJLufqsoIAB6VV1phzc=,tag:QT87ZKZIlSbMkvK4jphfhg==,type:str]
+keycloakAdminUser: ENC[AES256_GCM,data:+ucZLZ8=,iv:xsyxSVhcqr1jdn2U/XQhKfzrGs4sPPFpW8x0Y9plKW0=,tag:eir3byGAsTfSMSnfkvxstQ==,type:str]
 # this is required if email sending is to be enabled in keycloak
 # keycloakAdminEmail: admin@example.com
 buildDeployImage:
@@ -577,9 +577,6 @@ webhookHandler:
     podAnnotations: {}
     securityContext: {}
     resources:
-        limits:
-            memory: 250Mi
-            cpu: 50m
         requests:
             memory: 64Mi
             cpu: 50m
@@ -1241,19 +1238,19 @@ sops:
         - vault_url: https://kv-dplplat01-c3b2.vault.azure.net
           name: sops-key
           version: d82fe2456d6e4c4aaaaf808226bd5769
-          created_at: "2026-11-30T05:43:12Z"
-          enc: NFcDv8MTzQHBd1WhR63MITBHcOBXPUAMcFjlt5Oynp1IHKW2kUapI-Wi4dVuyn-YBVzEjok1h1vbTWmc9HofaLwjOAdDThHAau9ARtTur9A7XNth5LWbhZGKTgnkvrM0r3nbY-4B-Fmq1PLZ3b4P6gcRCrIhWQU1Jq_RETMN3Zue0XQzo9odKnZB07WIiemOnJATI095fEcKyG9Ny1GGHivRHwXWzbB2vbShes0yBMt3MBxDRO0StA2XV_fQvTwiFSEMs_3SOsZpadZDJvTNdOgRlEpybfcxzTom9NUWwem_Y0wxr7_5-d4xkgWvc8J7SqbQrYuuy-57IGShYQsxEfbBRSYmCIRvujRBzPhhYGfp4gUlllIu-tqyqsbdbplrBVBNqfJR7HUCR8RQkJyiB5KCKbtn6uxyDZApuZTGuHn7OKzmZJVhrwAtFPv714p1laaigBnTTTLicfjg3U2qtI42f-VdAyCUCgHPIQJVpq_V2kNaDu4OGaZ_peehWwG6IquI8whpPFuSimoEI936Z6KUUEjqEVZqw-wzceeJrr4w73pQMPHvx7yLgOCF0VsYUYMbKTA3o1EjbYLaQzGF6go7VNd1u-ZU1wtbfEYtrU_BRZID5Q2_pvyEOMtM4ByytGBD1ZSbJnH9YTvK--9o8dNGsPooVCRqpPXC6-ITYNs
+          created_at: "2026-12-03T06:19:10Z"
+          enc: mN3i5IBOzkUC8EWMALzL56jOE1HfAPe_lNeKWSpcGRfocq3hP1KMV4rKZb-DTdT4bkMYvYSkfX2MIB3uy_Y2Ex_FPFvxwcBvWlHygPw0DceJ4CNXSRhYH6Y3a_se0W0QF0b3_PLqbRH52aA5qOsScnN7js8WSzsGOjO33ob5PGnYFpGj8GLVftaLR84USZFan3dG-7EXsEQ1wS3xa0hjwldgHb8bAEBNqRSH9zLzABgM4Fi_mTWTQ4M8UMn30i38MG8JGX6g9yY2IPOymtsZPx-9IUTNUfeCo7LH2JoiMnI1z_4nvcikcZuFzYOKskjf-MiTwJyGa10HqhW7Zlr4-uODB-SuS-zMsPzx4zE6zHo1EQdSgzYq-LXqU6UZ2WFtr72FAs8MMcSkQ1CfkxxgUM6G2YxvkCgPC1Yuc9qbCrqn0k8x5TCwyKwQo4N6_DSWSPOlhJzTQYVg630ZTurmH0LKco6gDz9o1WZjqJQv6x-8PAIEivDTN3T9EYnIN_FH2jX2F2yicNx5ZotJwjTfU25OTimTGExnaAbn670UFEpCPQD3_ZqVxrgDr0bHcNBXXOk424INhM1PLgbusSvhZVdn1qYu3SS4Lkc9_UaLl1RvybT3Sk19YpH6yCoVC2su4sPYg5QnAjZACTcOb9UO2Sht1B6yKr0J4nsaNax9R_Y
     age:
         - recipient: age1q8yqc5jvhkk7ufj95tw25u3es0846pkrwgcd4pn9ctermr7e6cesn6l0gd
           enc: |
             -----BEGIN AGE ENCRYPTED FILE-----
-            YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBWcTNXRXVCOThFeEZkak1k
-            cjNuaUM0dWE1LzJxd0h1MzRsUUFZQXBEbTNvClJHTDQ4SWJiQWtaYzRocXNPVUpN
-            YlN5VUhJT3d1ZXNPQ0NzWjk2MzZ4SE0KLS0tIDhOT2g1dVpqVGpUSFZ2alI0YVVw
-            M0FESzNMRE03YXFEYjlqMWJ6czh6d2MK1uCN2DILB/OjbA/V/YXkETH0P7wVVMmG
-            A3hadpBWiNkq64Cx+JjWeHm4IHwXxPLL+eB02ZS9N33tql533wT2Og==
+            YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBlWDk2WnIwQWZZYWlUQTYv
+            bUhFY0NCTzFoRU5VWVVrSW9QTXVCSHM1akdFCnBrSlBuQ2xtT0VYZlVWU2NpdXBr
+            UzZDWkh4TTJZREN2amoxemJHdUsyNXcKLS0tIFFmdEl0UUxLa1g2VnZvKzY5YVlu
+            WVRhK2dpRGVrbm5IZGd3NVlMR01zVncKm77Py2JMjoxVqXrLoiblOiIWQBlw0/nW
+            CTOowB9mRG0VGW0rF/eqdZFGNgqoJ4zCFZlcMAWHBZXgcSOUcFabhg==
             -----END AGE ENCRYPTED FILE-----
-    lastmodified: "2026-11-30T05:43:15Z"
-    mac: ENC[AES256_GCM,data:TbH0V5oYCxbpzZqD4U6MsubBg5ATlr2b42AMfTKUfzOuyQ4h6MJXeBcyTetTUeubf5WL9ixiM3I9u8lIZjFPipHvDNwukA1p6s9qLxXnc4/J2eJ2VZeepO0uDvlxPj3EYEl7H1wc7XZ4fGjJwul7ArEdER485qfmQjjRZOQtWI8=,iv:Lpv8jt0n+iAw5o/T6KlkJJFiWYda41g4Jkp+9UFVW2I=,tag:XIH4eohem59CFM2YTAHZpw==,type:str]
+    lastmodified: "2026-12-03T06:19:13Z"
+    mac: ENC[AES256_GCM,data:fdLBlk09U3cULpftbM/MEm3HB4RvtFy1Ni9qTWlowXHqdp1Y0+3RU0AwakKTA22czeGESo9bvirNS2uhV895Si8W9+ihnV06bo64FuuuZF6VDhM06ESC7yhb2uPygSqvvfWmqQT0DnY13BEUbvhwVNSuZX6AJutjx1xQQ6QbZso=,iv:Z3p2PrV6MkIjsIOWlGZd3cihgGbv+XHAX7UoInrs+EY=,tag:b+m7+Z+8z+6MV9BhZhVjRQ==,type:str]
     encrypted_comment_regex: ENCRYPT
     version: 3.11.0
