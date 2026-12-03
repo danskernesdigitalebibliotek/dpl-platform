@@ -1,0 +1,11 @@
+apiVersion: v1
+data:
+  BUCKET_HOST: hoth.v2v.dk
+  BUCKET_NAME: DDF
+  BUCKET_PORT: "80"
+  BUCKET_REGION: ""
+  BUCKET_SUBREGION: ""
+kind: ConfigMap
+metadata:
+  name: b4r-ddf-bucket
+  namespace: k8up-v2
