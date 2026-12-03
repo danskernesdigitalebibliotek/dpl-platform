@@ -8,6 +8,7 @@ spec:
     s3:
       bucket: DDF
       endpoint: https://hoth.v2v.dk
+      bucket: ddf
       accessKeyIDSecretRef:
         name: b4r-credentials
         key: access-key-id
