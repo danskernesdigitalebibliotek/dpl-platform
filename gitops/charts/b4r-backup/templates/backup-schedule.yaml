@@ -6,7 +6,6 @@ metadata:
 spec:
   backend:
     s3:
-      bucket: DDF
       endpoint: https://hoth.v2v.dk
       bucket: ddf
       accessKeyIDSecretRef:
@@ -28,8 +27,7 @@ spec:
     schedule: '0 1 2 * *'
     # optional
     #promURL: https://prometheus-io-instance:8443
-  # prune:
-  #   schedule: '0 1 3 * *'
-  #   retention:
-  #     keepLast: 5
-  #     keepDaily: 14
+  prune:
+    schedule: '0 1 3 * *'
+    retention:
+      keepLast: 6 # We sent backups to B4R once a month. We only keep 6 months worth of backups a per the agreement
