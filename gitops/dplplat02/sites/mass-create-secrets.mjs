@@ -111,3 +111,8 @@ if (!keyValuesArg || typeof keyValuesArg === "undefined" || keyValuesArg == "und
   throw Error("No 'keyValues' provided. There must be at least one key-value pair. Exiting")
 }
 
+let seal = `${argv.seal}`
+if (!seal || typeof seal === "undefined" || seal == "true" || seal == "undefined") {
+  seal = true;
+}
+
