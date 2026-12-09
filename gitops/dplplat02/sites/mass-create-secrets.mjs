@@ -1,4 +1,5 @@
 #!/usr/bin/env zx
+import { randomInt } from 'node:crypto'
 
 const namespaces = [
   "aabenraa-main",
