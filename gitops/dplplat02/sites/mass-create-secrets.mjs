@@ -106,3 +106,8 @@ if (!secretName || typeof secretName === "undefined" || secretName == "undefined
   throw Error("No 'secretName' provided, exiting.")
 }
 
+const keyValuesArg = `${argv.keyValues}`
+if (!keyValuesArg || typeof keyValuesArg === "undefined" || keyValuesArg == "undefined" || !keyValuesArg.includes(":")) {
+  throw Error("No 'keyValues' provided. There must be at least one key-value pair. Exiting")
+}
+
