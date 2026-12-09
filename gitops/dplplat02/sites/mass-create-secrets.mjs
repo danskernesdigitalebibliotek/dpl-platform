@@ -131,3 +131,9 @@ for await (const namespace of namespaces) {
     await removeUnsealedSecret(namespace, secretName)
   }
 }
+
+async function createRepoSecret(namespace, secretName, keyValues) {
+  const fromLiterals = renderFromLiterals(keyValues);
+  await $`kubectl create secret generic ${secretName} ${fromLiterals.map(literal => literal)} -n ${namespace} -o yaml --dry-run=client > ${namespace}/templates/${secretName}.yaml`
+}
+
