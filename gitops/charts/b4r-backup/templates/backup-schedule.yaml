@@ -7,7 +7,7 @@ spec:
   backend:
     s3:
       endpoint: https://hoth.v2v.dk
-      bucket: ddf/{{ .Release.Namespace }}
+      bucket: ddf/sites/{{ .Release.Namespace }}
       accessKeyIDSecretRef:
         name: b4r-credentials
         key: access-key-id
