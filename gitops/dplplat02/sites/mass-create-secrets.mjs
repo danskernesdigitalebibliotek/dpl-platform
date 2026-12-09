@@ -116,3 +116,4 @@ if (!seal || typeof seal === "undefined" || seal == "true" || seal == "undefined
   seal = true;
 }
 
+console.log(`Creating secret named ${secretName} in all sites' templates folders at /gitops/dplplat02/sites/siteName`)
