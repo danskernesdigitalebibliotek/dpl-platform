@@ -5,3 +5,6 @@ dependencies:
   - name: autoscalers
     version: 0.0.16
     repository: oci://ghcr.io/danskernesdigitalebibliotek/dpl-platform/charts
+  - name: b4r-backup
+    version: 0.0.15
+    repository: oci://ghcr.io/danskernesdigitalebibliotek/dpl-platform/charts
