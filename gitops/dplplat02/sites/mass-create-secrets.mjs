@@ -101,3 +101,8 @@ const namespaces = [
   "vordingborg-main",
 ]
 
+const secretName = `${argv.secretName}`
+if (!secretName || typeof secretName === "undefined" || secretName == "undefined") {
+  throw Error("No 'secretName' provided, exiting.")
+}
+
