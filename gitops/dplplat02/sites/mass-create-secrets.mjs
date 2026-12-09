@@ -117,3 +117,17 @@ if (!seal || typeof seal === "undefined" || seal == "true" || seal == "undefined
 }
 
 console.log(`Creating secret named ${secretName} in all sites' templates folders at /gitops/dplplat02/sites/siteName`)
+for await (const namespace of namespaces) {
+  let keyValuePairs = [];
+  if (keyValuesArg.includes(",")) {
+    keyValuePairs = keyValuesArg.split(",");
+  } else {
+    keyValuePairs.push(keyValuesArg)
+  }
+  console.log(namespace)
+  await createRepoSecret(namespace, secretName, keyValuePairs)
+  if(seal == true) {
+    await sealSecret(namespace, secretName)
+    await removeUnsealedSecret(namespace, secretName)
+  }
+}
