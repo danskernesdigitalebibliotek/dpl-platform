@@ -138,6 +138,14 @@ async function createRepoSecret(namespace, secretName, keyValues) {
   await $`kubectl create secret generic ${secretName} ${fromLiterals.map(literal => literal)} -n ${namespace} -o yaml --dry-run=client > ${namespace}/templates/${secretName}.yaml`
 }
 
+async function sealSecret(namespace, secretName) {
+  try {
+    await $`kubeseal -o yaml --secret-file ${namespace}/templates/${secretName}.yaml > ${namespace}/templates/sealed-${secretName}.yaml`
+  } catch (error) {
+    console.error(`could not 'kubeseal' ${secretName}.yaml in ${namespace}.`, error)
+  }
+}
+
 
 function renderFromLiterals(keyValues) {
   const fromLiterals = keyValues.map(pair => {
