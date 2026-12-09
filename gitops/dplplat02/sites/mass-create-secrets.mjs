@@ -146,6 +146,13 @@ async function sealSecret(namespace, secretName) {
   }
 }
 
+async function removeUnsealedSecret(namespace, secretName) {
+  try {
+    await $`rm ${namespace}/templates/${secretName}.yaml`
+  } catch (error) {
+    throw Error(`failed to delete ${secretName}.yaml in /${namespace}/templates`)
+  }
+}
 
 function renderFromLiterals(keyValues) {
   const fromLiterals = keyValues.map(pair => {
