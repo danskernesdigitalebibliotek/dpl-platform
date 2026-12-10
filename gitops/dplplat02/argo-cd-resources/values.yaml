@@ -103,6 +103,11 @@ apps:
     namespace: lagoon-auxiliary
     automated: false
 
+  - name: lagoon-core
+    project: lagoon-core
+    namespace: lagoon-core
+    automated: true
+
   - name: k8up
     project: k8up
     namespace: k8up
