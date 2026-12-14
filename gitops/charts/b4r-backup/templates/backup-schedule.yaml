@@ -7,15 +7,15 @@ spec:
   backend:
     s3:
       endpoint: https://hoth.v2v.dk
-      bucket: ddf/{{ .Release.Namespace }}
+      bucket: ddf/sites/{{ .Release.Namespace }}
       accessKeyIDSecretRef:
-        name: b4r-credentials
-        key: access-key-id
+        name: b4r-s3-credentials
+        key: accessKey
       secretAccessKeySecretRef:
-        name: b4r-credentials
-        key: secret-access-key
+        name: b4r-s3-credentials
+        key: secretKey
     repoPasswordSecretRef:
-      name: b4r-repo-password
+      name: b4r-restic-repo-password
       key: password
   backup:
     schedule: '44 14 3 * *'
