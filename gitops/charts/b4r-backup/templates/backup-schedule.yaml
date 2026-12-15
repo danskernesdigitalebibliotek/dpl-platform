@@ -18,7 +18,7 @@ spec:
       name: b4r-restic-repo-password
       key: password
   backup:
-    schedule: '0 9 * * *'
+    schedule: '30 14 * * *'
     failedJobsHistoryLimit: 2
     successfulJobsHistoryLimit: 2
     # optional
