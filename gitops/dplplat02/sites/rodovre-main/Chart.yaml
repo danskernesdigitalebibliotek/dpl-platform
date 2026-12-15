@@ -6,11 +6,11 @@ dependencies:
     version: 0.0.3
     repository: oci://ghcr.io/danskernesdigitalebibliotek/dpl-platform/charts
   - name: autoscalers
-    version: 0.0.17
+    version: 0.0.16
     repository: oci://ghcr.io/danskernesdigitalebibliotek/dpl-platform/charts
   - name: lagoon-site-monitoring
     version: 0.0.1
     repository: oci://ghcr.io/danskernesdigitalebibliotek/dpl-platform/charts
   - name: b4r-backup
-    version: 0.0.16
+    version: 0.0.17
     repository: oci://ghcr.io/danskernesdigitalebibliotek/dpl-platform/charts
