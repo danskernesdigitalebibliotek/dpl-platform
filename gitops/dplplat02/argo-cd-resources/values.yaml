@@ -138,6 +138,8 @@ setNginxMaintenance: true
 
 sites:
   - name: canary-main
+    values:
+      setNginxMaintenance: true
 
   - name: canary-moduletest
 
