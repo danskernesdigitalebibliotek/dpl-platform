@@ -355,10 +355,6 @@ sites:
   - name: bnf-moduletest
 
   - name: cms-school-main
-    automated: false
-    proxy-pass-service:
-      host: cms-school.dplplat02.dpl.reload.dk
-      target: internal
 
   - name: cms-school-moduletest
 
