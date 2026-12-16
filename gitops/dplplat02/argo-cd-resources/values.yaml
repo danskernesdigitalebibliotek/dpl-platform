@@ -134,6 +134,7 @@ apps:
     automated: true
 
 automateSites: true
+setNginxMaintenance: true
 
 sites:
   - name: canary-main
