@@ -4,7 +4,9 @@ kind: Pod
 metadata:
   name: nginx-hello
   labels:
+    app.kubernetes.io/instance: nginx
     app: nginx-hello
+    app.kubernetes.io/name: nginx-php-persistent
 spec:
   containers:
     - name: nginx
