@@ -10,7 +10,7 @@ metadata:
 spec:
   containers:
     - name: nginx
-      image: nginxdemos/hello:plain-text
+      image: ghcr.io/johnnyjoy/nginx-micro:1.30.8-ssl-unprivileged
       ports:
         - containerPort: 8080
           name: http
