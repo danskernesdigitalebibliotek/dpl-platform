@@ -60,7 +60,9 @@ services:
       <<: *default-environment
 
   varnish:
-    image: uselagoon/varnish-6-drupal:latest
+    build:
+      context: .
+      dockerfile: lagoon/varnish.dockerfile
     labels:
       lagoon.type: varnish
     links:
