@@ -122,7 +122,7 @@ EndOfMessage
 ${routesIndent}  - varnish:
 ${singleRouteIndent}- "${primaryDomain}":
 ${singleRouteIndent}    annotations:
-${singleRouteIndent}      nginx.ingress.kubernetes.io/client-max-body-size: 50M
+${singleRouteIndent}      nginx.ingress.kubernetes.io/proxy-body-size: 50M
 EndOfMessage
 )
   fi
