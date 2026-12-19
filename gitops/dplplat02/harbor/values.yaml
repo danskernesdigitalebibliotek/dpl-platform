@@ -781,13 +781,17 @@ harbor:
     serviceAccountName: ""
     # mount the service account token
     automountServiceAccountToken: false
-    replicas: 1
+    replicas: 2
     revisionHistoryLimit: 10
     nodeSelector: {}
     tolerations:
       - key: noderole.dplplatform
         operator: Equal
         value: prod
+        effect: NoSchedule
+      - key: noderole.dplplatform
+        operator: Equal
+        value: database
         effect: NoSchedule
     affinity:
       nodeAffinity:
