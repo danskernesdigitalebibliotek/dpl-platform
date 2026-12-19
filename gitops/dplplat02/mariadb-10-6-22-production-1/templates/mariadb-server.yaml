@@ -29,7 +29,7 @@ spec:
     bind-address=*
     default_storage_engine=InnoDB
     binlog_format=row
-    max_connections=2000
+    max_connections=2500
     table_open_cache=4000
     table_definition_cache=800
     wait_timeout=1200
