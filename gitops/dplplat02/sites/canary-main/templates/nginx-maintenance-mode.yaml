@@ -10,7 +10,7 @@ metadata:
 spec:
   containers:
     - name: nginx
-      image: ghcr.io/johnnyjoy/nginx-micro:1.30.8-ssl-unprivileged
+      image: nginxdemos/hello:0.4
       volumeMounts:
       - name: nginx-static
         mountPath: /conf/nginx.conf
