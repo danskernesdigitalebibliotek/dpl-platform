@@ -10,13 +10,10 @@ metadata:
 spec:
   containers:
     - name: nginx
-      image: nginxdemos/hello:0.4
+      image: nginx:alpine
       volumeMounts:
-      - name: nginx-static
-        mountPath: /conf/nginx.conf
-        subPath: nginx.conf
       - name: index-html
-        mountPath: /www/index.html
+        mountPath: /usr/share/nginx/html/index.html
         subPath: index.html
       ports:
         - containerPort: 8080
