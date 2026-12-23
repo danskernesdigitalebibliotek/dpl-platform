@@ -39,7 +39,7 @@ data:
     http {
         access_log /dev/stdout;
         server {
-            listen 8080;
+            listen 80;
             root /www;
             index index.html;
             location / { try_files $uri $uri/ /index.html; }
