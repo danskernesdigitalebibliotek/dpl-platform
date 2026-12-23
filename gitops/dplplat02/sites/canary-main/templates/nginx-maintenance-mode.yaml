@@ -21,7 +21,7 @@ spec:
   volumes:
   - name: nginx-static
     configMap:
-    - name: nginx-static-config
+      name: nginx-static-config
 
 ---
 
