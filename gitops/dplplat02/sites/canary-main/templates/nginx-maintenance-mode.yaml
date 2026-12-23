@@ -11,9 +11,40 @@ spec:
   containers:
     - name: nginx
       image: ghcr.io/johnnyjoy/nginx-micro:1.30.8-ssl-unprivileged
+      volumeMounts:
+      - name: nginx-static
+        mountPath: /conf/nginx.conf
       ports:
         - containerPort: 80
           name: http
           protocol: TCP
+  volumes:
+  - name: nginx-static
+    configMap:
+    - name: nginx-static-config
+
+---
+
+apiVersion: v1
+data:
+  nginx-static.conf: |
+    user nginx;
+    worker_processes 1;
+    error_log /dev/stderr;
+    pid /tmp/nginx.pid;
+    events { worker_connections 1024; }
+    http {
+        access_log /dev/stdout;
+        server {
+            listen 80;
+            root /www;
+            index index.html;
+            location / { try_files $uri $uri/ /index.html; }
+        }
+    }
+kind: ConfigMap
+metadata:
+  name: nginx-static-config
+
 {{- end }}
   
