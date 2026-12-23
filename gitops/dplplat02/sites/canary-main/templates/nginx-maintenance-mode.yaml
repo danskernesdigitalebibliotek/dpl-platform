@@ -24,7 +24,7 @@ spec:
     configMap:
       name: nginx-static-config
       items:
-      - key: nginx.conf
+      - key: nginx-static.conf
         path: nginx.conf
 
 ---
