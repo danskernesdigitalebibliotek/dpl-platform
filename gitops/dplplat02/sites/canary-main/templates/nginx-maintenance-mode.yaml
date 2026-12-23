@@ -15,6 +15,9 @@ spec:
       - name: nginx-static
         mountPath: /conf/nginx.conf
         subPath: nginx.conf
+      - name: index-html
+        mountPath: /www/index.html
+        subPath: index.html
       ports:
         - containerPort: 8080
           name: http
@@ -26,6 +29,12 @@ spec:
       items:
       - key: nginx-static.conf
         path: nginx.conf
+  - name: index-html
+    configMap:
+      name: index-page
+      items:
+      - key: index.html
+        path: index.html
 
 ---
 
@@ -49,6 +58,30 @@ data:
 kind: ConfigMap
 metadata:
   name: nginx-static-config
+
+---
+
+apiVersion: v1
+data:
+  index.html: |
+    user nginx
+    worker_processes 1;
+    error_log /dev/stderr;
+    pid /tmp/nginx.pid;
+    events { worker_connections 1024; }
+    http {
+        access_log /dev/stdout;
+        server {
+            listen 8080;
+            root /www;
+            index index.html;
+            location / { try_files $uri $uri/ /index.html; }
+        }
+    }
+kind: ConfigMap
+metadata:
+  name: index-page
+
 
 {{- end }}
   
