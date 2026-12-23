@@ -12,7 +12,7 @@ spec:
     - name: nginx
       image: ghcr.io/johnnyjoy/nginx-micro:1.30.8-ssl-unprivileged
       ports:
-        - containerPort: 8080
+        - containerPort: 80
           name: http
           protocol: TCP
 {{- end }}
