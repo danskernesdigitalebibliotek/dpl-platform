@@ -16,7 +16,7 @@ spec:
         mountPath: /conf/nginx.conf
         subPath: nginx.conf
       ports:
-        - containerPort: 80
+        - containerPort: 8080
           name: http
           protocol: TCP
   volumes:
@@ -39,7 +39,7 @@ data:
     http {
         access_log /dev/stdout;
         server {
-            listen 80;
+            listen 8080;
             root /www;
             index index.html;
             location / { try_files $uri $uri/ /index.html; }
