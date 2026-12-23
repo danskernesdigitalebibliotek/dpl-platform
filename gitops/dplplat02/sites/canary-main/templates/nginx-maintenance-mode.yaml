@@ -71,7 +71,8 @@ data:
       <body>
           <p>This is an example of a simple HTML page with one paragraph.</p>
       </body>
-    </html>kind: ConfigMap
+    </html>
+kind: ConfigMap
 metadata:
   name: index-page
 
