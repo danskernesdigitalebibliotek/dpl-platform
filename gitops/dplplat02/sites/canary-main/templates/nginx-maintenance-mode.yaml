@@ -14,6 +14,7 @@ spec:
       volumeMounts:
       - name: nginx-static
         mountPath: /conf/nginx.conf
+        subPath: nginx.conf
       ports:
         - containerPort: 80
           name: http
@@ -22,6 +23,9 @@ spec:
   - name: nginx-static
     configMap:
       name: nginx-static-config
+      items:
+      - key: nginx.conf
+        path: nginx.conf
 
 ---
 
