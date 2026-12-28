@@ -17,6 +17,9 @@ COPY lagoon/conf/nginx/metrics /app/cms/web/_metrics
 COPY lagoon/conf/nginx/*.conf /etc/nginx/conf.d/drupal/
 RUN fix-permissions /etc/nginx/conf.d/drupal/
 
+COPY lagoon/conf/nginx/bot-protection/*.conf /etc/nginx/conf.d/
+RUN fix-permissions /etc/nginx/conf.d/
+
 # Define where the Drupal Root is located
 ENV WEBROOT=cms/web
 
